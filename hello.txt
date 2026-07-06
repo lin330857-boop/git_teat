@@ -1,2 +1,7 @@
 qwejk
+<<<<<<< HEAD
 test2
+=======
+qwe
+wqe
+>>>>>>> rolling
